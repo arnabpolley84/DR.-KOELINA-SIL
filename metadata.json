@@ -1,0 +1,6 @@
+{
+  "name": "Dr. Koelina Sil – Liver Care & Internal Medicine & Wellness Centre",
+  "description": "Official information website for Dr. Koelina Sil's Liver Care & Internal Medicine & Wellness Centre in Mukundapur, Kolkata. Contact 098310 45077 for consultation availability.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
